@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Detection | Cyber Security Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">⌁</span><div><strong>LINKLENS</strong><small>CYBER SECURITY LAB</small></div></div>
+    <span class="tag">COLLEGE PROJECT · 2026</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A SIMPLE URL AWARENESS TOOL</p>
+        <h1>Look closer.<br><em>Click safer.</em></h1>
+        <p class="intro">A small URL format checker that helps users notice common typing mistakes and understand what a website ending may represent.</p>
+        <a class="text-link" href="#checker">TRY THE URL CHECKER <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative URL security illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="lock">⌑</div><div class="url-chip">https://www.site.com</div>
+        <span class="spark s1">✳</span><span class="spark s2">✦</span><span class="spark s3">·</span>
+      </div>
+    </section>
+
+    <section class="checker-section" id="checker">
+      <div class="section-heading"><div><p class="eyebrow">01 / LIVE CHECK</p><h2>Inspect a URL</h2></div><span class="tiny-note">Format check · Not a malware scan</span></div>
+      <div class="checker-card">
+        <label for="urlInput">Paste or type a website address</label>
+        <div class="input-row"><input id="urlInput" type="text" spellcheck="false" placeholder="https://www.example.com"><button id="checkBtn">Check URL <span>→</span></button></div>
+        <p class="hint">This project expects the format <b>https://www.domain.com</b></p>
+        <div id="result" class="result neutral" aria-live="polite"><span class="result-icon">◎</span><div><strong>Waiting for a URL</strong><p>Your result will appear here.</p></div></div>
+      </div>
+    </section>
+
+    <section class="rules-section">
+      <div class="section-heading"><div><p class="eyebrow">02 / WHAT WE CHECK</p><h2>Small details matter.</h2></div></div>
+      <div class="rule-grid">
+        <article class="rule"><span class="number">01</span><div class="rule-icon">🔒</div><h3>HTTPS protocol</h3><p>Must begin with <b>https://</b>. HTTP or a missing protocol receives a yellow warning.</p></article>
+        <article class="rule"><span class="number">02</span><div class="rule-icon">／／</div><h3>Correct slashes</h3><p>Two forward slashes must appear immediately after the protocol colon.</p></article>
+        <article class="rule"><span class="number">03</span><div class="rule-icon">www.</div><h3>Exact www</h3><p>The expected prefix is <b>www.</b>, not <b>ww.</b>, <b>w.</b> or a misspelling.</p></article>
+        <article class="rule"><span class="number">04</span><div class="rule-icon">.com</div><h3>Domain ending</h3><p>Checks for a domain name and a recognised-looking ending such as .com, .org, .in or .gov.</p></article>
+      </div>
+    </section>
+
+    <section class="ending-section">
+      <div><p class="eyebrow">03 / COMMON DOMAIN ENDINGS</p><h2>What does the ending mean?</h2><p class="ending-intro">The ending is called a top-level domain (TLD). It gives a clue about the domain category or association.</p></div>
+      <div class="ending-list">
+        <div><b>.com</b><span>Originally intended for commercial websites; now used widely.</span></div>
+        <div><b>.org</b><span>Commonly associated with organisations, often non-profits.</span></div>
+        <div><b>.in</b><span>India’s country-code top-level domain.</span></div>
+        <div><b>.gov</b><span>Reserved for eligible government use in specific jurisdictions, such as .gov.in in India.</span></div>
+      </div>
+    </section>
+
+    <section class="note-section">
+      <div class="note-symbol">!</div><div><h3>One important cyber-safety reminder</h3><p>A correctly formatted URL is <b>not automatically safe</b>. A scam or phishing website can use HTTPS and a convincing domain. Always check the spelling, the actual domain, and whether you trust the source before entering personal information.</p></div>
+    </section>
+  </main>
+  <footer><span>LINKLENS · URL DETECTION PROJECT</span><span>Learn the format. Think before you click.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
